@@ -1,5 +1,5 @@
 import sqlite3 as sqlite
-
+# só pra conseguir commitar
 def criar_conta():
     
     print("=== CRIAR CONTA ===")
